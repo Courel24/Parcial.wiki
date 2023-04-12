@@ -58,8 +58,6 @@ Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuen
 
 Para el montaje se debe tener encuenta que en el primer requisito se especifica el uso de PLC, por lo que el Arduino va a actuar como PLC y el código de Codesys se tradujo para OpenPLC para su correcto funcionamiento. Las mayores diferencias radican en que para montar en físico se debe tener en cuenta los sensores y actuadores que se van a implementar.
 
-MOSTRAR CODIGO EN OPENPLC
-
 ## Implementos
 
 Se hace uso de sensor infrarrojo FC-03 para la detección de las mandarinas que llegan al final de la banda, cuya función principal radica en el conteo de mandarinas para la precisión requerida, para el conteo de las mandarinas y como luz indicadora se puede ver en el sensor cuando se enciende la luz verde propia del sensor 
